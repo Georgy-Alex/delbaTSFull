@@ -1,0 +1,78 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  padding: 20px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #0b132a;
+
+  .flame {
+    font-size: 32px;
+    color: #f53855;
+  }
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+}
+
+.navLink {
+  color: #4F5665;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s;
+
+  &:hover {
+    color: #f53855;
+  }
+}
+
+.auth {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.signIn {
+  color: #0B132A;
+  font-weight: 500;
+  text-decoration: none;
+
+  &:hover {
+    color: #0b132a;
+  }
+}
+
+.signUp {
+  background: transparent;
+  color: #f53855;
+  border: 2px solid #f53855;
+  padding: 12px 32px;
+  border-radius: 50px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s;
+
+  &:hover {
+    background: #f53855;
+    color: white;
+  }
+}
